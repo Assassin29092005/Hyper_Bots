@@ -1,0 +1,3309 @@
+{
+  "team_id": "Assassin",
+  "findings": [
+    {
+      "finding_id": "F-001",
+      "category": "arithmetic_error",
+      "pages": [
+        49,
+        50
+      ],
+      "document_refs": [
+        "INV-2025-00010"
+      ],
+      "description": "Grand total should be 4736744.27 (subtotal + CGST + SGST), not 4737744.28",
+      "reported_value": "4737744.28",
+      "correct_value": "4736744.27"
+    },
+    {
+      "finding_id": "F-002",
+      "category": "arithmetic_error",
+      "pages": [
+        62
+      ],
+      "document_refs": [
+        "INV-2025-00011"
+      ],
+      "description": "Grand total should be 1015845.54 (subtotal + CGST + SGST), not 1016845.55",
+      "reported_value": "1016845.55",
+      "correct_value": "1015845.54"
+    },
+    {
+      "finding_id": "F-003",
+      "category": "arithmetic_error",
+      "pages": [
+        302,
+        303
+      ],
+      "document_refs": [
+        "INV-2025-00012"
+      ],
+      "description": "Grand total should be 2753335.08 (subtotal + CGST + SGST), not 2754335.07",
+      "reported_value": "2754335.07",
+      "correct_value": "2753335.08"
+    },
+    {
+      "finding_id": "F-004",
+      "category": "arithmetic_error",
+      "pages": [
+        308,
+        309
+      ],
+      "document_refs": [
+        "INV-2025-00009"
+      ],
+      "description": "CGST+SGST should be 491691.33 (CGST=245845.66, SGST=245845.66), not 490691.32",
+      "reported_value": "490691.32",
+      "correct_value": "491691.33"
+    },
+    {
+      "finding_id": "F-005",
+      "category": "arithmetic_error",
+      "pages": [
+        358,
+        359
+      ],
+      "document_refs": [
+        "INV-2025-00007"
+      ],
+      "description": "CGST+SGST should be 271108.90 (CGST=135554.45, SGST=135554.45), not 270608.90",
+      "reported_value": "270608.90",
+      "correct_value": "271108.90"
+    },
+    {
+      "finding_id": "F-006",
+      "category": "arithmetic_error",
+      "pages": [
+        379
+      ],
+      "document_refs": [
+        "INV-2025-00004"
+      ],
+      "description": "Line item 1: 8.34 x 24036.44 should be 200463.91, not 201463.91",
+      "reported_value": "201463.91",
+      "correct_value": "200463.91"
+    },
+    {
+      "finding_id": "F-007",
+      "category": "arithmetic_error",
+      "pages": [
+        428,
+        429
+      ],
+      "document_refs": [
+        "INV-2025-00003"
+      ],
+      "description": "Line item 1: 40.45 x 6000.86 should be 242734.79, not 241734.79",
+      "reported_value": "241734.79",
+      "correct_value": "242734.79"
+    },
+    {
+      "finding_id": "F-008",
+      "category": "arithmetic_error",
+      "pages": [
+        446,
+        447
+      ],
+      "document_refs": [
+        "INV-2025-00001"
+      ],
+      "description": "Line item 1: 43.14 x 22160.93 should be 956022.52, not 956522.52",
+      "reported_value": "956522.52",
+      "correct_value": "956022.52"
+    },
+    {
+      "finding_id": "F-009",
+      "category": "arithmetic_error",
+      "pages": [
+        451
+      ],
+      "document_refs": [
+        "INV-2025-00008"
+      ],
+      "description": "CGST+SGST should be 248653.21 (CGST=124326.60, SGST=124326.60), not 248453.20",
+      "reported_value": "248453.20",
+      "correct_value": "248653.21"
+    },
+    {
+      "finding_id": "F-010",
+      "category": "arithmetic_error",
+      "pages": [
+        511,
+        512
+      ],
+      "document_refs": [
+        "INV-2025-00005"
+      ],
+      "description": "Subtotal should be 2568947.15, not 2567947.15",
+      "reported_value": "2567947.15",
+      "correct_value": "2568947.15"
+    },
+    {
+      "finding_id": "F-011",
+      "category": "arithmetic_error",
+      "pages": [
+        634,
+        635
+      ],
+      "document_refs": [
+        "INV-2025-00006"
+      ],
+      "description": "Subtotal should be 3989029.70, not 3988029.70",
+      "reported_value": "3988029.70",
+      "correct_value": "3989029.70"
+    },
+    {
+      "finding_id": "F-012",
+      "category": "arithmetic_error",
+      "pages": [
+        647
+      ],
+      "document_refs": [
+        "INV-2025-00002"
+      ],
+      "description": "Line item 1: 36.10 x 1106.11 should be 39930.57, not 40930.57",
+      "reported_value": "40930.57",
+      "correct_value": "39930.57"
+    },
+    {
+      "finding_id": "F-013",
+      "category": "billing_typo",
+      "pages": [
+        5,
+        6
+      ],
+      "document_refs": [
+        "INV-2025-00015"
+      ],
+      "description": "Line item 1: 0.45 hours looks like time notation (0:45), should be 0.75 hours. Amount should be 6157.10",
+      "reported_value": "0.45",
+      "correct_value": "0.75"
+    },
+    {
+      "finding_id": "F-014",
+      "category": "billing_typo",
+      "pages": [
+        130,
+        131
+      ],
+      "document_refs": [
+        "INV-2025-00016"
+      ],
+      "description": "Line item 1: 1.15 hours looks like time notation (1:15), should be 1.25 hours. Amount should be 30498.29",
+      "reported_value": "1.15",
+      "correct_value": "1.25"
+    },
+    {
+      "finding_id": "F-015",
+      "category": "billing_typo",
+      "pages": [
+        369,
+        370
+      ],
+      "document_refs": [
+        "INV-2025-00014"
+      ],
+      "description": "Line item 1: 0.30 hours looks like time notation (0:30), should be 0.50 hours. Amount should be 12485.44",
+      "reported_value": "0.30",
+      "correct_value": "0.50"
+    },
+    {
+      "finding_id": "F-016",
+      "category": "billing_typo",
+      "pages": [
+        593
+      ],
+      "document_refs": [
+        "INV-2025-00013"
+      ],
+      "description": "Line item 1: 0.15 hours looks like time notation (0:15), should be 0.25 hours. Amount should be 3486.37",
+      "reported_value": "0.15",
+      "correct_value": "0.25"
+    },
+    {
+      "finding_id": "F-017",
+      "category": "duplicate_line_item",
+      "pages": [
+        79,
+        80
+      ],
+      "document_refs": [
+        "INV-2025-00020"
+      ],
+      "description": "Line item 7 is identical to line item 1: 'Database Administration' qty=10.00 rate=4500.00 amount=45000.00",
+      "reported_value": "2 x 45000.00",
+      "correct_value": "45000.00"
+    },
+    {
+      "finding_id": "F-018",
+      "category": "duplicate_line_item",
+      "pages": [
+        371,
+        372
+      ],
+      "document_refs": [
+        "INV-2025-00019"
+      ],
+      "description": "Line item 6 is identical to line item 1: 'Cybersecurity Audit' qty=2.00 rate=18000.00 amount=36000.00",
+      "reported_value": "2 x 36000.00",
+      "correct_value": "36000.00"
+    },
+    {
+      "finding_id": "F-019",
+      "category": "duplicate_line_item",
+      "pages": [
+        482,
+        483,
+        484
+      ],
+      "document_refs": [
+        "INV-2025-00018"
+      ],
+      "description": "Line item 11 is identical to line item 1: 'Cloud Migration Consulting' qty=3.00 rate=25000.00 amount=75000.00",
+      "reported_value": "2 x 75000.00",
+      "correct_value": "75000.00"
+    },
+    {
+      "finding_id": "F-020",
+      "category": "duplicate_line_item",
+      "pages": [
+        509,
+        510
+      ],
+      "document_refs": [
+        "INV-2025-00017"
+      ],
+      "description": "Line item 7 is identical to line item 1: 'IT Infrastructure Support' qty=5.00 rate=12000.00 amount=60000.00",
+      "reported_value": "2 x 60000.00",
+      "correct_value": "60000.00"
+    },
+    {
+      "finding_id": "F-021",
+      "category": "invalid_date",
+      "pages": [
+        51
+      ],
+      "document_refs": [
+        "INV-2025-00030"
+      ],
+      "description": "Invalid date 31/09/2025: day 31 exceeds max 30 for month 9",
+      "reported_value": "31/09/2025",
+      "correct_value": "Valid date needed (day 31 exceeds max 30 for month 9)"
+    },
+    {
+      "finding_id": "F-022",
+      "category": "invalid_date",
+      "pages": [
+        77,
+        78
+      ],
+      "document_refs": [
+        "INV-2025-00027"
+      ],
+      "description": "Invalid date 29/02/2025: Feb 29 in non-leap year 2025",
+      "reported_value": "29/02/2025",
+      "correct_value": "Valid date needed (Feb 29 in non-leap year 2025)"
+    },
+    {
+      "finding_id": "F-023",
+      "category": "invalid_date",
+      "pages": [
+        209,
+        210
+      ],
+      "document_refs": [
+        "INV-2025-00029"
+      ],
+      "description": "Invalid date 32/07/2025: day 32 exceeds max 31 for month 7",
+      "reported_value": "32/07/2025",
+      "correct_value": "Valid date needed (day 32 exceeds max 31 for month 7)"
+    },
+    {
+      "finding_id": "F-024",
+      "category": "invalid_date",
+      "pages": [
+        226,
+        227
+      ],
+      "document_refs": [
+        "INV-2025-00024"
+      ],
+      "description": "Invalid date 31/06/2025: day 31 exceeds max 30 for month 6",
+      "reported_value": "31/06/2025",
+      "correct_value": "Valid date needed (day 31 exceeds max 30 for month 6)"
+    },
+    {
+      "finding_id": "F-025",
+      "category": "invalid_date",
+      "pages": [
+        231,
+        232
+      ],
+      "document_refs": [
+        "INV-2025-00025"
+      ],
+      "description": "Invalid date 31/09/2025: day 31 exceeds max 30 for month 9",
+      "reported_value": "31/09/2025",
+      "correct_value": "Valid date needed (day 31 exceeds max 30 for month 9)"
+    },
+    {
+      "finding_id": "F-026",
+      "category": "invalid_date",
+      "pages": [
+        266,
+        267
+      ],
+      "document_refs": [
+        "INV-2025-00021"
+      ],
+      "description": "Invalid date 31/02/2025: day 31 exceeds max 28 for month 2",
+      "reported_value": "31/02/2025",
+      "correct_value": "Valid date needed (day 31 exceeds max 28 for month 2)"
+    },
+    {
+      "finding_id": "F-027",
+      "category": "invalid_date",
+      "pages": [
+        378
+      ],
+      "document_refs": [
+        "INV-2025-00028"
+      ],
+      "description": "Invalid date 00/05/2025: day is 0",
+      "reported_value": "00/05/2025",
+      "correct_value": "Valid date needed (day is 0)"
+    },
+    {
+      "finding_id": "F-028",
+      "category": "invalid_date",
+      "pages": [
+        414,
+        415
+      ],
+      "document_refs": [
+        "INV-2025-00022"
+      ],
+      "description": "Invalid date 30/02/2025: day 30 exceeds max 28 for month 2",
+      "reported_value": "30/02/2025",
+      "correct_value": "Valid date needed (day 30 exceeds max 28 for month 2)"
+    },
+    {
+      "finding_id": "F-029",
+      "category": "invalid_date",
+      "pages": [
+        436,
+        437
+      ],
+      "document_refs": [
+        "INV-2025-00023"
+      ],
+      "description": "Invalid date 31/04/2025: day 31 exceeds max 30 for month 4",
+      "reported_value": "31/04/2025",
+      "correct_value": "Valid date needed (day 31 exceeds max 30 for month 4)"
+    },
+    {
+      "finding_id": "F-030",
+      "category": "invalid_date",
+      "pages": [
+        552
+      ],
+      "document_refs": [
+        "INV-2025-00026"
+      ],
+      "description": "Invalid date 31/11/2025: day 31 exceeds max 30 for month 11",
+      "reported_value": "31/11/2025",
+      "correct_value": "Valid date needed (day 31 exceeds max 30 for month 11)"
+    },
+    {
+      "finding_id": "F-031",
+      "category": "wrong_tax_rate",
+      "pages": [
+        21,
+        22
+      ],
+      "document_refs": [
+        "INV-2025-00037"
+      ],
+      "description": "Line item 1 (HSN 49011010): taxed at 12% instead of 5%",
+      "reported_value": "12%",
+      "correct_value": "5%"
+    },
+    {
+      "finding_id": "F-032",
+      "category": "wrong_tax_rate",
+      "pages": [
+        202,
+        203
+      ],
+      "document_refs": [
+        "INV-2025-00038"
+      ],
+      "description": "Line item 1 (HSN 999210): taxed at 5% instead of 0%",
+      "reported_value": "5%",
+      "correct_value": "0%"
+    },
+    {
+      "finding_id": "F-033",
+      "category": "wrong_tax_rate",
+      "pages": [
+        239,
+        240
+      ],
+      "document_refs": [
+        "INV-2025-00031"
+      ],
+      "description": "Line item 1 (HSN 998311): taxed at 12% instead of 18%",
+      "reported_value": "12%",
+      "correct_value": "18%"
+    },
+    {
+      "finding_id": "F-034",
+      "category": "wrong_tax_rate",
+      "pages": [
+        280,
+        281
+      ],
+      "document_refs": [
+        "INV-2025-00036"
+      ],
+      "description": "Line item 1 (HSN 85171210): taxed at 18% instead of 12%",
+      "reported_value": "18%",
+      "correct_value": "12%"
+    },
+    {
+      "finding_id": "F-035",
+      "category": "wrong_tax_rate",
+      "pages": [
+        288
+      ],
+      "document_refs": [
+        "INV-2025-00034"
+      ],
+      "description": "Line item 1 (HSN 998511): taxed at 18% instead of 5%",
+      "reported_value": "18%",
+      "correct_value": "5%"
+    },
+    {
+      "finding_id": "F-036",
+      "category": "wrong_tax_rate",
+      "pages": [
+        344
+      ],
+      "document_refs": [
+        "INV-2025-00032"
+      ],
+      "description": "Line item 1 (HSN 998313): taxed at 12% instead of 18%",
+      "reported_value": "12%",
+      "correct_value": "18%"
+    },
+    {
+      "finding_id": "F-037",
+      "category": "wrong_tax_rate",
+      "pages": [
+        387
+      ],
+      "document_refs": [
+        "INV-2025-00039"
+      ],
+      "description": "Line item 1 (HSN 998311): taxed at 12% instead of 18%",
+      "reported_value": "12%",
+      "correct_value": "18%"
+    },
+    {
+      "finding_id": "F-038",
+      "category": "wrong_tax_rate",
+      "pages": [
+        406,
+        407
+      ],
+      "document_refs": [
+        "INV-2025-00035"
+      ],
+      "description": "Line item 1 (HSN 996331): taxed at 18% instead of 5%",
+      "reported_value": "18%",
+      "correct_value": "5%"
+    },
+    {
+      "finding_id": "F-039",
+      "category": "wrong_tax_rate",
+      "pages": [
+        462
+      ],
+      "document_refs": [
+        "INV-2025-00033"
+      ],
+      "description": "Line item 1 (HSN 84433100): taxed at 18% instead of 28%",
+      "reported_value": "18%",
+      "correct_value": "28%"
+    },
+    {
+      "finding_id": "F-040",
+      "category": "wrong_tax_rate",
+      "pages": [
+        615
+      ],
+      "document_refs": [
+        "INV-2025-00040"
+      ],
+      "description": "Line item 1 (HSN 84433100): taxed at 18% instead of 28%",
+      "reported_value": "18%",
+      "correct_value": "28%"
+    },
+    {
+      "finding_id": "F-041",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        24,
+        162
+      ],
+      "document_refs": [
+        "INV-2025-00053",
+        "PO-2025-00013"
+      ],
+      "description": "Line item 'Annual Maintenance Contract - HVAC': invoice qty 27.00 != PO qty 24",
+      "reported_value": "27.00",
+      "correct_value": "24"
+    },
+    {
+      "finding_id": "F-042",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        52,
+        641
+      ],
+      "document_refs": [
+        "INV-2025-00049",
+        "PO-2025-00009"
+      ],
+      "description": "Line item 'API Integration Development': invoice rate 18824.27 != PO rate 15403.75",
+      "reported_value": "18824.27",
+      "correct_value": "15403.75"
+    },
+    {
+      "finding_id": "F-043",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        75,
+        538
+      ],
+      "document_refs": [
+        "INV-2025-00052",
+        "PO-2025-00012"
+      ],
+      "description": "Line item 'Data Analytics Platform Development': invoice rate 3470.41 != PO rate 17795.42",
+      "reported_value": "3470.41",
+      "correct_value": "17795.42"
+    },
+    {
+      "finding_id": "F-044",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        117,
+        118,
+        637
+      ],
+      "document_refs": [
+        "INV-2025-00046",
+        "PO-2025-00006"
+      ],
+      "description": "Line item 'Courier & Logistics Services': invoice qty 40.00 != PO qty 37",
+      "reported_value": "40.00",
+      "correct_value": "37"
+    },
+    {
+      "finding_id": "F-045",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        140,
+        674
+      ],
+      "document_refs": [
+        "INV-2025-00047",
+        "PO-2025-00007"
+      ],
+      "description": "Line item 'Annual Maintenance Contract - HVAC': invoice rate 5669.85 != PO rate 745.96",
+      "reported_value": "5669.85",
+      "correct_value": "745.96"
+    },
+    {
+      "finding_id": "F-046",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        285,
+        230
+      ],
+      "document_refs": [
+        "INV-2025-00048",
+        "PO-2025-00008"
+      ],
+      "description": "Line item 'Software License - Enterprise Edition': invoice qty 23.00 != PO qty 13",
+      "reported_value": "23.00",
+      "correct_value": "13"
+    },
+    {
+      "finding_id": "F-047",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        334,
+        444
+      ],
+      "document_refs": [
+        "INV-2025-00042",
+        "PO-2025-00002"
+      ],
+      "description": "Line item 'Printing & Stationery Supply': invoice rate 2004.33 != PO rate 10366.04",
+      "reported_value": "2004.33",
+      "correct_value": "10366.04"
+    },
+    {
+      "finding_id": "F-048",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        418,
+        419,
+        553
+      ],
+      "document_refs": [
+        "INV-2025-00054",
+        "PO-2025-00014"
+      ],
+      "description": "Line item 'Business Process Reengineering': invoice rate 5657.30 != PO rate 19066.38",
+      "reported_value": "5657.30",
+      "correct_value": "19066.38"
+    },
+    {
+      "finding_id": "F-049",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        425,
+        15
+      ],
+      "document_refs": [
+        "INV-2025-00055",
+        "PO-2025-00015"
+      ],
+      "description": "Line item 'ERP Implementation - Module Configuratio': invoice qty 92.00 != PO qty 89",
+      "reported_value": "92.00",
+      "correct_value": "89"
+    },
+    {
+      "finding_id": "F-050",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        438,
+        439,
+        683
+      ],
+      "document_refs": [
+        "INV-2025-00051",
+        "PO-2025-00011"
+      ],
+      "description": "Line item 'Database Administration - Annual Contrac': invoice qty 90.00 != PO qty 87",
+      "reported_value": "90.00",
+      "correct_value": "87"
+    },
+    {
+      "finding_id": "F-051",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        449,
+        450,
+        583,
+        584
+      ],
+      "document_refs": [
+        "INV-2025-00044",
+        "PO-2025-00004"
+      ],
+      "description": "Line item 'Technical Training - Batch 1': invoice rate 4943.27 != PO rate 15273.94",
+      "reported_value": "4943.27",
+      "correct_value": "15273.94"
+    },
+    {
+      "finding_id": "F-052",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        457,
+        294
+      ],
+      "document_refs": [
+        "INV-2025-00045",
+        "PO-2025-00005"
+      ],
+      "description": "Line item 'Software License - Enterprise Edition': invoice qty 38.00 != PO qty 35",
+      "reported_value": "38.00",
+      "correct_value": "35"
+    },
+    {
+      "finding_id": "F-053",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        576,
+        121
+      ],
+      "document_refs": [
+        "INV-2025-00050",
+        "PO-2025-00010"
+      ],
+      "description": "Line item 'API Integration Development': invoice qty 32.00 != PO qty 29",
+      "reported_value": "32.00",
+      "correct_value": "29"
+    },
+    {
+      "finding_id": "F-054",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        610,
+        305
+      ],
+      "document_refs": [
+        "INV-2025-00043",
+        "PO-2025-00003"
+      ],
+      "description": "Line item 'UI/UX Design Services - Mobile App': invoice qty 67.00 != PO qty 64",
+      "reported_value": "67.00",
+      "correct_value": "64"
+    },
+    {
+      "finding_id": "F-055",
+      "category": "po_invoice_mismatch",
+      "pages": [
+        642,
+        411
+      ],
+      "document_refs": [
+        "INV-2025-00041",
+        "PO-2025-00001"
+      ],
+      "description": "Line item 'Printing & Stationery Supply': invoice qty 49.00 != PO qty 46",
+      "reported_value": "49.00",
+      "correct_value": "46"
+    },
+    {
+      "finding_id": "F-056",
+      "category": "vendor_name_typo",
+      "pages": [
+        158,
+        159
+      ],
+      "document_refs": [
+        "INV-2025-00061"
+      ],
+      "description": "Vendor name 'Zensar Technlogies Ltd' appears to be a typo for 'Zensar Technologies Ltd' (similarity: 97.77777777777777%)",
+      "reported_value": "Zensar Technlogies Ltd",
+      "correct_value": "Zensar Technologies Ltd"
+    },
+    {
+      "finding_id": "F-057",
+      "category": "vendor_name_typo",
+      "pages": [
+        208
+      ],
+      "document_refs": [
+        "INV-2025-00057"
+      ],
+      "description": "Vendor name 'Tech Mahinrda Ltd' appears to be a typo for 'Tech Mahindra Ltd' (similarity: 94.11764705882352%)",
+      "reported_value": "Tech Mahinrda Ltd",
+      "correct_value": "Tech Mahindra Ltd"
+    },
+    {
+      "finding_id": "F-058",
+      "category": "vendor_name_typo",
+      "pages": [
+        234,
+        235
+      ],
+      "document_refs": [
+        "INV-2025-00056"
+      ],
+      "description": "Vendor name 'Larsen & Tourbo Ltd' appears to be a typo for 'Larsen & Toubro Ltd' (similarity: 94.73684210526316%)",
+      "reported_value": "Larsen & Tourbo Ltd",
+      "correct_value": "Larsen & Toubro Ltd"
+    },
+    {
+      "finding_id": "F-059",
+      "category": "vendor_name_typo",
+      "pages": [
+        250
+      ],
+      "document_refs": [
+        "INV-2025-00059"
+      ],
+      "description": "Vendor name 'Mphaises Ltd' appears to be a typo for 'Mphasis Ltd' (similarity: 86.95652173913044%)",
+      "reported_value": "Mphaises Ltd",
+      "correct_value": "Mphasis Ltd"
+    },
+    {
+      "finding_id": "F-060",
+      "category": "vendor_name_typo",
+      "pages": [
+        349,
+        350
+      ],
+      "document_refs": [
+        "INV-2025-00063"
+      ],
+      "description": "Vendor name 'Infossys Ltd' appears to be a typo for 'Infosys Ltd' (similarity: 95.65217391304348%)",
+      "reported_value": "Infossys Ltd",
+      "correct_value": "Infosys Ltd"
+    },
+    {
+      "finding_id": "F-061",
+      "category": "vendor_name_typo",
+      "pages": [
+        396,
+        397
+      ],
+      "document_refs": [
+        "INV-2025-00064"
+      ],
+      "description": "Vendor name 'HCL Technolgoies Ltd' appears to be a typo for 'HCL Technologies Ltd' (similarity: 95.0%)",
+      "reported_value": "HCL Technolgoies Ltd",
+      "correct_value": "HCL Technologies Ltd"
+    },
+    {
+      "finding_id": "F-062",
+      "category": "vendor_name_typo",
+      "pages": [
+        431,
+        432
+      ],
+      "document_refs": [
+        "INV-2025-00065"
+      ],
+      "description": "Vendor name 'Brittania Industries Ltd' appears to be a typo for 'Britannia Industries Ltd' (similarity: 95.83333333333334%)",
+      "reported_value": "Brittania Industries Ltd",
+      "correct_value": "Britannia Industries Ltd"
+    },
+    {
+      "finding_id": "F-063",
+      "category": "vendor_name_typo",
+      "pages": [
+        453
+      ],
+      "document_refs": [
+        "INV-2025-00060"
+      ],
+      "description": "Vendor name 'Coforgr Ltd' appears to be a typo for 'Coforge Ltd' (similarity: 90.9090909090909%)",
+      "reported_value": "Coforgr Ltd",
+      "correct_value": "Coforge Ltd"
+    },
+    {
+      "finding_id": "F-064",
+      "category": "vendor_name_typo",
+      "pages": [
+        506,
+        507
+      ],
+      "document_refs": [
+        "INV-2025-00062"
+      ],
+      "description": "Vendor name 'Wripo Ltd' appears to be a typo for 'Wipro Ltd' (similarity: 88.88888888888889%)",
+      "reported_value": "Wripo Ltd",
+      "correct_value": "Wipro Ltd"
+    },
+    {
+      "finding_id": "F-065",
+      "category": "vendor_name_typo",
+      "pages": [
+        601,
+        602
+      ],
+      "document_refs": [
+        "INV-2025-00058"
+      ],
+      "description": "Vendor name 'Persistant Systems Ltd' appears to be a typo for 'Persistent Systems Ltd' (similarity: 95.45454545454545%)",
+      "reported_value": "Persistant Systems Ltd",
+      "correct_value": "Persistent Systems Ltd"
+    },
+    {
+      "finding_id": "F-066",
+      "category": "double_payment",
+      "pages": [
+        836,
+        837,
+        847
+      ],
+      "document_refs": [
+        "BS-2025-00002",
+        "BS-2025-00008"
+      ],
+      "description": "Payment ref NEFT542883 amount 51039.59 to 'Payment to Godrej Consumer Pro' appears in both BS-2025-00002 and BS-2025-00008",
+      "reported_value": "51039.59 x 2",
+      "correct_value": "51039.59"
+    },
+    {
+      "finding_id": "F-067",
+      "category": "double_payment",
+      "pages": [
+        836,
+        837,
+        847
+      ],
+      "document_refs": [
+        "BS-2025-00002",
+        "BS-2025-00008"
+      ],
+      "description": "Payment ref NEFT624507 amount 37827.84 to 'Payment to ABB India Ltd' appears in both BS-2025-00002 and BS-2025-00008",
+      "reported_value": "37827.84 x 2",
+      "correct_value": "37827.84"
+    },
+    {
+      "finding_id": "F-068",
+      "category": "double_payment",
+      "pages": [
+        836,
+        837,
+        847
+      ],
+      "document_refs": [
+        "BS-2025-00002",
+        "BS-2025-00008"
+      ],
+      "description": "Payment ref NEFT144500 amount 48471.10 to 'Payment to Tata Elxsi Ltd' appears in both BS-2025-00002 and BS-2025-00008",
+      "reported_value": "48471.10 x 2",
+      "correct_value": "48471.10"
+    },
+    {
+      "finding_id": "F-069",
+      "category": "double_payment",
+      "pages": [
+        838,
+        839,
+        848,
+        849
+      ],
+      "document_refs": [
+        "BS-2025-00003",
+        "BS-2025-00009"
+      ],
+      "description": "Payment ref NEFT715326 amount 66714.19 to 'Payment to Axis Bank Ltd' appears in both BS-2025-00003 and BS-2025-00009",
+      "reported_value": "66714.19 x 2",
+      "correct_value": "66714.19"
+    },
+    {
+      "finding_id": "F-070",
+      "category": "double_payment",
+      "pages": [
+        838,
+        839,
+        848,
+        849
+      ],
+      "document_refs": [
+        "BS-2025-00003",
+        "BS-2025-00009"
+      ],
+      "description": "Payment ref NEFT128309 amount 73713.44 to 'Payment to Maruti Suzuki India' appears in both BS-2025-00003 and BS-2025-00009",
+      "reported_value": "73713.44 x 2",
+      "correct_value": "73713.44"
+    },
+    {
+      "finding_id": "F-071",
+      "category": "double_payment",
+      "pages": [
+        838,
+        839,
+        848,
+        849
+      ],
+      "document_refs": [
+        "BS-2025-00003",
+        "BS-2025-00009"
+      ],
+      "description": "Payment ref NEFT202665 amount 47075.33 to 'Payment to Tata Consultancy Se' appears in both BS-2025-00003 and BS-2025-00009",
+      "reported_value": "47075.33 x 2",
+      "correct_value": "47075.33"
+    },
+    {
+      "finding_id": "F-072",
+      "category": "double_payment",
+      "pages": [
+        840,
+        841,
+        850,
+        851
+      ],
+      "document_refs": [
+        "BS-2025-00004",
+        "BS-2025-00010"
+      ],
+      "description": "Payment ref NEFT169408 amount 57165.49 to 'Payment to Mphasis Ltd' appears in both BS-2025-00004 and BS-2025-00010",
+      "reported_value": "57165.49 x 2",
+      "correct_value": "57165.49"
+    },
+    {
+      "finding_id": "F-073",
+      "category": "double_payment",
+      "pages": [
+        840,
+        841,
+        850,
+        851
+      ],
+      "document_refs": [
+        "BS-2025-00004",
+        "BS-2025-00010"
+      ],
+      "description": "Payment ref NEFT449598 amount 65311.74 to 'Payment to HDFC Bank Ltd' appears in both BS-2025-00004 and BS-2025-00010",
+      "reported_value": "65311.74 x 2",
+      "correct_value": "65311.74"
+    },
+    {
+      "finding_id": "F-074",
+      "category": "double_payment",
+      "pages": [
+        842,
+        843,
+        852,
+        853
+      ],
+      "document_refs": [
+        "BS-2025-00005",
+        "BS-2025-00011"
+      ],
+      "description": "Payment ref NEFT104127 amount 39300.50 to 'Payment to Hindustan Unilever' appears in both BS-2025-00005 and BS-2025-00011",
+      "reported_value": "39300.50 x 2",
+      "correct_value": "39300.50"
+    },
+    {
+      "finding_id": "F-075",
+      "category": "double_payment",
+      "pages": [
+        842,
+        843,
+        852,
+        853
+      ],
+      "document_refs": [
+        "BS-2025-00005",
+        "BS-2025-00011"
+      ],
+      "description": "Payment ref NEFT752575 amount 69874.34 to 'Payment to Bajaj Auto Ltd' appears in both BS-2025-00005 and BS-2025-00011",
+      "reported_value": "69874.34 x 2",
+      "correct_value": "69874.34"
+    },
+    {
+      "finding_id": "F-076",
+      "category": "ifsc_mismatch",
+      "pages": [
+        108
+      ],
+      "document_refs": [
+        "INV-2025-00067"
+      ],
+      "description": "Invoice IFSC 'HDFC0001234' doesn't match Vendor Master IFSC 'UBIN07846634' for vendor 'Dabur India Ltd'",
+      "reported_value": "HDFC0001234",
+      "correct_value": "UBIN07846634"
+    },
+    {
+      "finding_id": "F-077",
+      "category": "ifsc_mismatch",
+      "pages": [
+        165,
+        166
+      ],
+      "document_refs": [
+        "INV-2025-00066"
+      ],
+      "description": "Invoice IFSC 'HDFC0001234' doesn't match Vendor Master IFSC 'UTIB09581543' for vendor 'HCL Technologies Ltd'",
+      "reported_value": "HDFC0001234",
+      "correct_value": "UTIB09581543"
+    },
+    {
+      "finding_id": "F-078",
+      "category": "ifsc_mismatch",
+      "pages": [
+        167,
+        168
+      ],
+      "document_refs": [
+        "INV-2025-00068"
+      ],
+      "description": "Invoice IFSC 'HDFC0001234' doesn't match Vendor Master IFSC 'ICIC04391535' for vendor 'ABB India Ltd'",
+      "reported_value": "HDFC0001234",
+      "correct_value": "ICIC04391535"
+    },
+    {
+      "finding_id": "F-079",
+      "category": "ifsc_mismatch",
+      "pages": [
+        221
+      ],
+      "document_refs": [
+        "INV-2025-00070"
+      ],
+      "description": "Invoice IFSC 'HDFC0001234' doesn't match Vendor Master IFSC 'KKBK02020043' for vendor 'Tech Mahindra Ltd'",
+      "reported_value": "HDFC0001234",
+      "correct_value": "KKBK02020043"
+    },
+    {
+      "finding_id": "F-080",
+      "category": "ifsc_mismatch",
+      "pages": [
+        352
+      ],
+      "document_refs": [
+        "INV-2025-00069"
+      ],
+      "description": "Invoice IFSC 'HDFC0001234' doesn't match Vendor Master IFSC 'PUNB00205095' for vendor 'ITC Ltd'",
+      "reported_value": "HDFC0001234",
+      "correct_value": "PUNB00205095"
+    },
+    {
+      "finding_id": "F-081",
+      "category": "duplicate_expense",
+      "pages": [
+        900,
+        901,
+        931
+      ],
+      "document_refs": [
+        "EXP-2025-00020",
+        "EXP-2025-00019"
+      ],
+      "description": "Expense 'Software License - Delhi' on 09/06/2025 for 14309.98 claimed in both EXP-2025-00020 and EXP-2025-00019",
+      "reported_value": "14309.98 x 2",
+      "correct_value": "14309.98"
+    },
+    {
+      "finding_id": "F-082",
+      "category": "duplicate_expense",
+      "pages": [
+        902,
+        903,
+        927
+      ],
+      "document_refs": [
+        "EXP-2025-00013",
+        "EXP-2025-00014"
+      ],
+      "description": "Expense 'Parking - Ahmedabad' on 02/01/2025 for 10385.17 claimed in both EXP-2025-00013 and EXP-2025-00014",
+      "reported_value": "10385.17 x 2",
+      "correct_value": "10385.17"
+    },
+    {
+      "finding_id": "F-083",
+      "category": "duplicate_expense",
+      "pages": [
+        909,
+        910,
+        966,
+        967
+      ],
+      "document_refs": [
+        "EXP-2025-00002",
+        "EXP-2025-00001"
+      ],
+      "description": "Expense 'Professional Membership - Ba' on 24/06/2025 for 2747.50 claimed in both EXP-2025-00002 and EXP-2025-00001",
+      "reported_value": "2747.50 x 2",
+      "correct_value": "2747.50"
+    },
+    {
+      "finding_id": "F-084",
+      "category": "duplicate_expense",
+      "pages": [
+        923,
+        924,
+        943,
+        944
+      ],
+      "document_refs": [
+        "EXP-2025-00008",
+        "EXP-2025-00007"
+      ],
+      "description": "Expense 'Client Gift - Bangalore' on 09/01/2025 for 11108.89 claimed in both EXP-2025-00008 and EXP-2025-00007",
+      "reported_value": "11108.89 x 2",
+      "correct_value": "11108.89"
+    },
+    {
+      "finding_id": "F-085",
+      "category": "duplicate_expense",
+      "pages": [
+        925,
+        926,
+        989,
+        990
+      ],
+      "document_refs": [
+        "EXP-2025-00005",
+        "EXP-2025-00006"
+      ],
+      "description": "Expense 'Professional Membership - De' on 28/03/2025 for 7350.63 claimed in both EXP-2025-00005 and EXP-2025-00006",
+      "reported_value": "7350.63 x 2",
+      "correct_value": "7350.63"
+    },
+    {
+      "finding_id": "F-086",
+      "category": "duplicate_expense",
+      "pages": [
+        947,
+        986,
+        987
+      ],
+      "document_refs": [
+        "EXP-2025-00011",
+        "EXP-2025-00012"
+      ],
+      "description": "Expense 'Conference Registration - Ko' on 11/03/2025 for 4973.81 claimed in both EXP-2025-00011 and EXP-2025-00012",
+      "reported_value": "4973.81 x 2",
+      "correct_value": "4973.81"
+    },
+    {
+      "finding_id": "F-087",
+      "category": "duplicate_expense",
+      "pages": [
+        948,
+        949,
+        996,
+        997
+      ],
+      "document_refs": [
+        "EXP-2025-00018",
+        "EXP-2025-00017"
+      ],
+      "description": "Expense 'Courier/Postage - Lucknow' on 10/01/2025 for 11147.16 claimed in both EXP-2025-00018 and EXP-2025-00017",
+      "reported_value": "11147.16 x 2",
+      "correct_value": "11147.16"
+    },
+    {
+      "finding_id": "F-088",
+      "category": "duplicate_expense",
+      "pages": [
+        954,
+        955,
+        994
+      ],
+      "document_refs": [
+        "EXP-2025-00010",
+        "EXP-2025-00009"
+      ],
+      "description": "Expense 'Training Fee - Delhi' on 29/03/2025 for 14421.56 claimed in both EXP-2025-00010 and EXP-2025-00009",
+      "reported_value": "14421.56 x 2",
+      "correct_value": "14421.56"
+    },
+    {
+      "finding_id": "F-089",
+      "category": "duplicate_expense",
+      "pages": [
+        958,
+        959,
+        962,
+        963
+      ],
+      "document_refs": [
+        "EXP-2025-00015",
+        "EXP-2025-00016"
+      ],
+      "description": "Expense 'Hotel Accommodation - Kolkat' on 24/02/2025 for 10251.93 claimed in both EXP-2025-00015 and EXP-2025-00016",
+      "reported_value": "10251.93 x 2",
+      "correct_value": "10251.93"
+    },
+    {
+      "finding_id": "F-090",
+      "category": "duplicate_expense",
+      "pages": [
+        969,
+        970,
+        982,
+        983
+      ],
+      "document_refs": [
+        "EXP-2025-00004",
+        "EXP-2025-00003"
+      ],
+      "description": "Expense 'Printing/Stationery - Kolkat' on 20/05/2025 for 11949.86 claimed in both EXP-2025-00004 and EXP-2025-00003",
+      "reported_value": "11949.86 x 2",
+      "correct_value": "11949.86"
+    },
+    {
+      "finding_id": "F-096",
+      "category": "gstin_state_mismatch",
+      "pages": [
+        76
+      ],
+      "document_refs": [
+        "INV-2025-00076"
+      ],
+      "description": "GSTIN 01MOVHL9365E1ZJ indicates state Jammu and Kashmir (code 01) but address says Telangana",
+      "reported_value": "Telangana",
+      "correct_value": "Jammu and Kashmir"
+    },
+    {
+      "finding_id": "F-097",
+      "category": "gstin_state_mismatch",
+      "pages": [
+        178
+      ],
+      "document_refs": [
+        "INV-2025-00078"
+      ],
+      "description": "GSTIN 14YGGCU2946D1Z7 indicates state Manipur (code 14) but address says Delhi",
+      "reported_value": "Delhi",
+      "correct_value": "Manipur"
+    },
+    {
+      "finding_id": "F-098",
+      "category": "gstin_state_mismatch",
+      "pages": [
+        264
+      ],
+      "document_refs": [
+        "INV-2025-00079"
+      ],
+      "description": "GSTIN 36STKHF8213R2ZN indicates state Telangana (code 36) but address says Delhi",
+      "reported_value": "Delhi",
+      "correct_value": "Telangana"
+    },
+    {
+      "finding_id": "F-099",
+      "category": "gstin_state_mismatch",
+      "pages": [
+        380,
+        381
+      ],
+      "document_refs": [
+        "INV-2025-00077"
+      ],
+      "description": "GSTIN 02KBAHR9713I2ZT indicates state Himachal Pradesh (code 02) but address says Gujarat",
+      "reported_value": "Gujarat",
+      "correct_value": "Himachal Pradesh"
+    },
+    {
+      "finding_id": "F-100",
+      "category": "gstin_state_mismatch",
+      "pages": [
+        456
+      ],
+      "document_refs": [
+        "INV-2025-00080"
+      ],
+      "description": "GSTIN 29ISTPJ7395K1Z9 indicates state Karnataka (code 29) but address says Maharashtra",
+      "reported_value": "Maharashtra",
+      "correct_value": "Karnataka"
+    },
+    {
+      "finding_id": "F-101",
+      "category": "quantity_accumulation",
+      "pages": [
+        254,
+        255,
+        7,
+        8,
+        292,
+        293,
+        340,
+        341,
+        354,
+        355,
+        648,
+        649
+      ],
+      "document_refs": [
+        "PO-2025-00024",
+        "INV-2025-00097",
+        "INV-2025-00100",
+        "INV-2025-00096",
+        "INV-2025-00098",
+        "INV-2025-00099"
+      ],
+      "description": "Total invoiced qty 156.00 for 'API Integration Development' exceeds PO qty 6 by 2500.0%",
+      "reported_value": "156.00",
+      "correct_value": "6"
+    },
+    {
+      "finding_id": "F-102",
+      "category": "quantity_accumulation",
+      "pages": [
+        622,
+        11,
+        152,
+        160,
+        315,
+        621
+      ],
+      "document_refs": [
+        "PO-2025-00034",
+        "INV-2025-00146",
+        "INV-2025-00150",
+        "INV-2025-00147",
+        "INV-2025-00148",
+        "INV-2025-00149"
+      ],
+      "description": "Total invoiced qty 276.00 for 'ERP Implementation - Module Configuratio' exceeds PO qty 48 by 475.0%",
+      "reported_value": "276.00",
+      "correct_value": "48"
+    },
+    {
+      "finding_id": "F-103",
+      "category": "quantity_accumulation",
+      "pages": [
+        388,
+        13,
+        58,
+        132
+      ],
+      "document_refs": [
+        "PO-2025-00040",
+        "INV-2025-00169",
+        "INV-2025-00170",
+        "INV-2025-00168"
+      ],
+      "description": "Total invoiced qty 348.00 for 'Digital Marketing Campaign Management' exceeds PO qty 71 by 390.1%",
+      "reported_value": "348.00",
+      "correct_value": "71"
+    },
+    {
+      "finding_id": "F-104",
+      "category": "quantity_accumulation",
+      "pages": [
+        205,
+        206,
+        16,
+        17,
+        30,
+        31,
+        65,
+        66,
+        338,
+        339,
+        639,
+        640
+      ],
+      "document_refs": [
+        "PO-2025-00028",
+        "INV-2025-00118",
+        "INV-2025-00116",
+        "INV-2025-00117",
+        "INV-2025-00119",
+        "INV-2025-00120"
+      ],
+      "description": "Total invoiced qty 204.00 for 'Interior Design Consultation' exceeds PO qty 55 by 270.9%",
+      "reported_value": "204.00",
+      "correct_value": "55"
+    },
+    {
+      "finding_id": "F-105",
+      "category": "quantity_accumulation",
+      "pages": [
+        145,
+        20,
+        243,
+        361
+      ],
+      "document_refs": [
+        "PO-2025-00037",
+        "INV-2025-00159",
+        "INV-2025-00160",
+        "INV-2025-00161"
+      ],
+      "description": "Total invoiced qty 312.00 for 'Annual Maintenance Contract - HVAC' exceeds PO qty 9 by 3366.7%",
+      "reported_value": "312.00",
+      "correct_value": "9"
+    },
+    {
+      "finding_id": "F-106",
+      "category": "quantity_accumulation",
+      "pages": [
+        301,
+        23,
+        171,
+        172,
+        620
+      ],
+      "document_refs": [
+        "PO-2025-00036",
+        "INV-2025-00156",
+        "INV-2025-00158",
+        "INV-2025-00157"
+      ],
+      "description": "Total invoiced qty 300.00 for 'Digital Marketing Campaign Management' exceeds PO qty 43 by 597.7%",
+      "reported_value": "300.00",
+      "correct_value": "43"
+    },
+    {
+      "finding_id": "F-107",
+      "category": "quantity_accumulation",
+      "pages": [
+        125,
+        126,
+        28,
+        29,
+        110,
+        111,
+        326,
+        327,
+        526,
+        527,
+        594,
+        595
+      ],
+      "document_refs": [
+        "PO-2025-00030",
+        "INV-2025-00126",
+        "INV-2025-00127",
+        "INV-2025-00130",
+        "INV-2025-00128",
+        "INV-2025-00129"
+      ],
+      "description": "Total invoiced qty 228.00 for 'UI/UX Design Services - Mobile App' exceeds PO qty 18 by 1166.7%",
+      "reported_value": "228.00",
+      "correct_value": "18"
+    },
+    {
+      "finding_id": "F-108",
+      "category": "quantity_accumulation",
+      "pages": [
+        420,
+        421,
+        36,
+        37,
+        262,
+        263,
+        562,
+        563
+      ],
+      "document_refs": [
+        "PO-2025-00049",
+        "INV-2025-00195",
+        "INV-2025-00196",
+        "INV-2025-00197"
+      ],
+      "description": "Total invoiced qty 456.00 for 'Catering Services - Corporate Events' exceeds PO qty 5 by 9020.0%",
+      "reported_value": "456.00",
+      "correct_value": "5"
+    },
+    {
+      "finding_id": "F-109",
+      "category": "quantity_accumulation",
+      "pages": [
+        501,
+        53,
+        54,
+        268,
+        269,
+        657
+      ],
+      "document_refs": [
+        "PO-2025-00051",
+        "INV-2025-00202",
+        "INV-2025-00203",
+        "INV-2025-00201"
+      ],
+      "description": "Total invoiced qty 480.00 for 'API Integration Development' exceeds PO qty 6 by 7900.0%",
+      "reported_value": "480.00",
+      "correct_value": "6"
+    },
+    {
+      "finding_id": "F-110",
+      "category": "quantity_accumulation",
+      "pages": [
+        69,
+        57,
+        85,
+        261,
+        278,
+        412
+      ],
+      "document_refs": [
+        "PO-2025-00032",
+        "INV-2025-00136",
+        "INV-2025-00137",
+        "INV-2025-00139",
+        "INV-2025-00138",
+        "INV-2025-00140"
+      ],
+      "description": "Total invoiced qty 252.00 for 'Quality Assurance Testing Services' exceeds PO qty 38 by 563.2%",
+      "reported_value": "252.00",
+      "correct_value": "38"
+    },
+    {
+      "finding_id": "F-111",
+      "category": "quantity_accumulation",
+      "pages": [
+        676,
+        677,
+        63,
+        64,
+        470,
+        471,
+        558,
+        559
+      ],
+      "document_refs": [
+        "PO-2025-00054",
+        "INV-2025-00211",
+        "INV-2025-00210",
+        "INV-2025-00212"
+      ],
+      "description": "Total invoiced qty 516.00 for 'Business Process Reengineering' exceeds PO qty 17 by 2935.3%",
+      "reported_value": "516.00",
+      "correct_value": "17"
+    },
+    {
+      "finding_id": "F-112",
+      "category": "quantity_accumulation",
+      "pages": [
+        229,
+        82,
+        187,
+        405
+      ],
+      "document_refs": [
+        "PO-2025-00038",
+        "INV-2025-00164",
+        "INV-2025-00162",
+        "INV-2025-00163"
+      ],
+      "description": "Total invoiced qty 324.00 for 'Database Administration - Annual Contrac' exceeds PO qty 28 by 1057.1%",
+      "reported_value": "324.00",
+      "correct_value": "28"
+    },
+    {
+      "finding_id": "F-113",
+      "category": "quantity_accumulation",
+      "pages": [
+        32,
+        84,
+        211,
+        251,
+        318,
+        611
+      ],
+      "document_refs": [
+        "PO-2025-00033",
+        "INV-2025-00144",
+        "INV-2025-00143",
+        "INV-2025-00145",
+        "INV-2025-00141",
+        "INV-2025-00142"
+      ],
+      "description": "Total invoiced qty 264.00 for 'Technical Training - Batch 1' exceeds PO qty 9 by 2833.3%",
+      "reported_value": "264.00",
+      "correct_value": "9"
+    },
+    {
+      "finding_id": "F-114",
+      "category": "quantity_accumulation",
+      "pages": [
+        413,
+        94,
+        101,
+        271,
+        328,
+        626
+      ],
+      "document_refs": [
+        "PO-2025-00022",
+        "INV-2025-00088",
+        "INV-2025-00089",
+        "INV-2025-00087",
+        "INV-2025-00090",
+        "INV-2025-00086"
+      ],
+      "description": "Total invoiced qty 132.00 for 'Office Furniture Supply' exceeds PO qty 31 by 325.8%",
+      "reported_value": "132.00",
+      "correct_value": "31"
+    },
+    {
+      "finding_id": "F-115",
+      "category": "quantity_accumulation",
+      "pages": [
+        356,
+        99,
+        237,
+        286,
+        496,
+        567
+      ],
+      "document_refs": [
+        "PO-2025-00026",
+        "INV-2025-00106",
+        "INV-2025-00109",
+        "INV-2025-00110",
+        "INV-2025-00108",
+        "INV-2025-00107"
+      ],
+      "description": "Total invoiced qty 180.00 for 'Technical Training - Batch 1' exceeds PO qty 12 by 1400.0%",
+      "reported_value": "180.00",
+      "correct_value": "12"
+    },
+    {
+      "finding_id": "F-116",
+      "category": "quantity_accumulation",
+      "pages": [
+        627,
+        628,
+        106,
+        107,
+        295,
+        296,
+        363,
+        364,
+        479,
+        480,
+        681,
+        682
+      ],
+      "document_refs": [
+        "PO-2025-00031",
+        "INV-2025-00131",
+        "INV-2025-00134",
+        "INV-2025-00135",
+        "INV-2025-00132",
+        "INV-2025-00133"
+      ],
+      "description": "Total invoiced qty 240.00 for 'Compliance Advisory Services' exceeds PO qty 39 by 515.4%",
+      "reported_value": "240.00",
+      "correct_value": "39"
+    },
+    {
+      "finding_id": "F-117",
+      "category": "quantity_accumulation",
+      "pages": [
+        461,
+        112,
+        136,
+        300,
+        313,
+        513
+      ],
+      "document_refs": [
+        "PO-2025-00027",
+        "INV-2025-00115",
+        "INV-2025-00112",
+        "INV-2025-00113",
+        "INV-2025-00114",
+        "INV-2025-00111"
+      ],
+      "description": "Total invoiced qty 192.00 for 'Software License - Enterprise Edition' exceeds PO qty 57 by 236.8%",
+      "reported_value": "192.00",
+      "correct_value": "57"
+    },
+    {
+      "finding_id": "F-118",
+      "category": "quantity_accumulation",
+      "pages": [
+        603,
+        123,
+        335,
+        588
+      ],
+      "document_refs": [
+        "PO-2025-00047",
+        "INV-2025-00189",
+        "INV-2025-00191",
+        "INV-2025-00190"
+      ],
+      "description": "Total invoiced qty 432.00 for 'Annual Maintenance Contract - HVAC' exceeds PO qty 54 by 700.0%",
+      "reported_value": "432.00",
+      "correct_value": "54"
+    },
+    {
+      "finding_id": "F-119",
+      "category": "quantity_accumulation",
+      "pages": [
+        244,
+        127,
+        518,
+        547
+      ],
+      "document_refs": [
+        "PO-2025-00043",
+        "INV-2025-00178",
+        "INV-2025-00179",
+        "INV-2025-00177"
+      ],
+      "description": "Total invoiced qty 384.00 for 'API Integration Development' exceeds PO qty 86 by 346.5%",
+      "reported_value": "384.00",
+      "correct_value": "86"
+    },
+    {
+      "finding_id": "F-120",
+      "category": "quantity_accumulation",
+      "pages": [
+        541,
+        542,
+        149,
+        150,
+        198,
+        199,
+        494,
+        495
+      ],
+      "document_refs": [
+        "PO-2025-00050",
+        "INV-2025-00198",
+        "INV-2025-00200",
+        "INV-2025-00199"
+      ],
+      "description": "Total invoiced qty 468.00 for 'Catering Services - Corporate Events' exceeds PO qty 33 by 1318.2%",
+      "reported_value": "468.00",
+      "correct_value": "33"
+    },
+    {
+      "finding_id": "F-121",
+      "category": "quantity_accumulation",
+      "pages": [
+        97,
+        153,
+        551,
+        568
+      ],
+      "document_refs": [
+        "PO-2025-00055",
+        "INV-2025-00215",
+        "INV-2025-00213",
+        "INV-2025-00214"
+      ],
+      "description": "Total invoiced qty 528.00 for 'Printing & Stationery Supply' exceeds PO qty 34 by 1452.9%",
+      "reported_value": "528.00",
+      "correct_value": "34"
+    },
+    {
+      "finding_id": "F-122",
+      "category": "quantity_accumulation",
+      "pages": [
+        38,
+        154,
+        155,
+        342,
+        343,
+        394,
+        395,
+        441,
+        623
+      ],
+      "document_refs": [
+        "PO-2025-00025",
+        "INV-2025-00101",
+        "INV-2025-00103",
+        "INV-2025-00105",
+        "INV-2025-00102",
+        "INV-2025-00104"
+      ],
+      "description": "Total invoiced qty 168.00 for 'Cloud Migration Consulting - Phase 1' exceeds PO qty 36 by 366.7%",
+      "reported_value": "168.00",
+      "correct_value": "36"
+    },
+    {
+      "finding_id": "F-123",
+      "category": "quantity_accumulation",
+      "pages": [
+        481,
+        174,
+        175,
+        320,
+        332,
+        514,
+        515,
+        606,
+        607
+      ],
+      "document_refs": [
+        "PO-2025-00029",
+        "INV-2025-00124",
+        "INV-2025-00125",
+        "INV-2025-00123",
+        "INV-2025-00122",
+        "INV-2025-00121"
+      ],
+      "description": "Total invoiced qty 216.00 for 'Annual Maintenance Contract - HVAC' exceeds PO qty 29 by 644.8%",
+      "reported_value": "216.00",
+      "correct_value": "29"
+    },
+    {
+      "finding_id": "F-124",
+      "category": "quantity_accumulation",
+      "pages": [
+        306,
+        182,
+        183,
+        252,
+        253,
+        373,
+        374
+      ],
+      "document_refs": [
+        "PO-2025-00045",
+        "INV-2025-00185",
+        "INV-2025-00184",
+        "INV-2025-00183"
+      ],
+      "description": "Total invoiced qty 408.00 for 'Technical Training - Batch 1' exceeds PO qty 18 by 2166.7%",
+      "reported_value": "408.00",
+      "correct_value": "18"
+    },
+    {
+      "finding_id": "F-125",
+      "category": "quantity_accumulation",
+      "pages": [
+        500,
+        192,
+        287,
+        458,
+        589,
+        590
+      ],
+      "document_refs": [
+        "PO-2025-00035",
+        "INV-2025-00151",
+        "INV-2025-00153",
+        "INV-2025-00155",
+        "INV-2025-00152",
+        "INV-2025-00154"
+      ],
+      "description": "Total invoiced qty 288.00 for 'Database Administration - Annual Contrac' exceeds PO qty 24 by 1100.0%",
+      "reported_value": "288.00",
+      "correct_value": "24"
+    },
+    {
+      "finding_id": "F-126",
+      "category": "quantity_accumulation",
+      "pages": [
+        86,
+        214,
+        491,
+        573
+      ],
+      "document_refs": [
+        "PO-2025-00053",
+        "INV-2025-00208",
+        "INV-2025-00209",
+        "INV-2025-00207"
+      ],
+      "description": "Total invoiced qty 504.00 for 'Printing & Stationery Supply' exceeds PO qty 22 by 2190.9%",
+      "reported_value": "504.00",
+      "correct_value": "22"
+    },
+    {
+      "finding_id": "F-127",
+      "category": "quantity_accumulation",
+      "pages": [
+        191,
+        220,
+        392,
+        393,
+        442,
+        443,
+        498,
+        499,
+        516
+      ],
+      "document_refs": [
+        "PO-2025-00021",
+        "INV-2025-00084",
+        "INV-2025-00085",
+        "INV-2025-00081",
+        "INV-2025-00082",
+        "INV-2025-00083"
+      ],
+      "description": "Total invoiced qty 120.00 for 'Printing & Stationery Supply' exceeds PO qty 59 by 103.4%",
+      "reported_value": "120.00",
+      "correct_value": "59"
+    },
+    {
+      "finding_id": "F-128",
+      "category": "quantity_accumulation",
+      "pages": [
+        90,
+        91,
+        222,
+        223,
+        241,
+        242,
+        347,
+        348,
+        539,
+        540,
+        672,
+        673
+      ],
+      "document_refs": [
+        "PO-2025-00023",
+        "INV-2025-00094",
+        "INV-2025-00091",
+        "INV-2025-00093",
+        "INV-2025-00095",
+        "INV-2025-00092"
+      ],
+      "description": "Total invoiced qty 144.00 for 'Project Management Consulting' exceeds PO qty 10 by 1340.0%",
+      "reported_value": "144.00",
+      "correct_value": "10"
+    },
+    {
+      "finding_id": "F-129",
+      "category": "quantity_accumulation",
+      "pages": [
+        455,
+        236,
+        248,
+        368
+      ],
+      "document_refs": [
+        "PO-2025-00041",
+        "INV-2025-00171",
+        "INV-2025-00172",
+        "INV-2025-00173"
+      ],
+      "description": "Total invoiced qty 360.00 for 'Cloud Migration Consulting - Phase 1' exceeds PO qty 11 by 3172.7%",
+      "reported_value": "360.00",
+      "correct_value": "11"
+    },
+    {
+      "finding_id": "F-130",
+      "category": "quantity_accumulation",
+      "pages": [
+        636,
+        275,
+        468,
+        535
+      ],
+      "document_refs": [
+        "PO-2025-00046",
+        "INV-2025-00187",
+        "INV-2025-00186",
+        "INV-2025-00188"
+      ],
+      "description": "Total invoiced qty 420.00 for 'Hardware Procurement - Laptops' exceeds PO qty 74 by 467.6%",
+      "reported_value": "420.00",
+      "correct_value": "74"
+    },
+    {
+      "finding_id": "F-131",
+      "category": "quantity_accumulation",
+      "pages": [
+        488,
+        357,
+        474,
+        475,
+        650,
+        651
+      ],
+      "document_refs": [
+        "PO-2025-00044",
+        "INV-2025-00180",
+        "INV-2025-00181",
+        "INV-2025-00182"
+      ],
+      "description": "Total invoiced qty 396.00 for 'API Integration Development' exceeds PO qty 19 by 1984.2%",
+      "reported_value": "396.00",
+      "correct_value": "19"
+    },
+    {
+      "finding_id": "F-132",
+      "category": "quantity_accumulation",
+      "pages": [
+        493,
+        376,
+        377,
+        408,
+        409,
+        545,
+        546
+      ],
+      "document_refs": [
+        "PO-2025-00048",
+        "INV-2025-00194",
+        "INV-2025-00192",
+        "INV-2025-00193"
+      ],
+      "description": "Total invoiced qty 444.00 for 'Printing & Stationery Supply' exceeds PO qty 59 by 652.5%",
+      "reported_value": "444.00",
+      "correct_value": "59"
+    },
+    {
+      "finding_id": "F-133",
+      "category": "quantity_accumulation",
+      "pages": [
+        489,
+        490,
+        522,
+        523,
+        577,
+        578,
+        678,
+        679
+      ],
+      "document_refs": [
+        "PO-2025-00052",
+        "INV-2025-00205",
+        "INV-2025-00204",
+        "INV-2025-00206"
+      ],
+      "description": "Total invoiced qty 492.00 for 'Server Maintenance & Support' exceeds PO qty 35 by 1305.7%",
+      "reported_value": "492.00",
+      "correct_value": "35"
+    },
+    {
+      "finding_id": "F-134",
+      "category": "quantity_accumulation",
+      "pages": [
+        124,
+        528,
+        582,
+        624
+      ],
+      "document_refs": [
+        "PO-2025-00039",
+        "INV-2025-00167",
+        "INV-2025-00166",
+        "INV-2025-00165"
+      ],
+      "description": "Total invoiced qty 336.00 for 'Server Maintenance & Support' exceeds PO qty 8 by 4100.0%",
+      "reported_value": "336.00",
+      "correct_value": "8"
+    },
+    {
+      "finding_id": "F-135",
+      "category": "quantity_accumulation",
+      "pages": [
+        18,
+        574,
+        575,
+        585,
+        586,
+        665,
+        666
+      ],
+      "document_refs": [
+        "PO-2025-00042",
+        "INV-2025-00176",
+        "INV-2025-00175",
+        "INV-2025-00174"
+      ],
+      "description": "Total invoiced qty 372.00 for 'Server Maintenance & Support' exceeds PO qty 20 by 1760.0%",
+      "reported_value": "372.00",
+      "correct_value": "20"
+    },
+    {
+      "finding_id": "F-136",
+      "category": "price_escalation",
+      "pages": [
+        505,
+        9,
+        70,
+        114,
+        670
+      ],
+      "document_refs": [
+        "PO-2025-00063",
+        "INV-2025-00246",
+        "INV-2025-00244",
+        "INV-2025-00247",
+        "INV-2025-00245"
+      ],
+      "description": "All 4 invoices for 'Software License - Enterprise Edition' charge rates exceeding PO rate 12000.00 (max: 18000.00)",
+      "reported_value": "18000.00",
+      "correct_value": "12000.00"
+    },
+    {
+      "finding_id": "F-137",
+      "category": "price_escalation",
+      "pages": [
+        608,
+        42,
+        43,
+        95,
+        391,
+        532,
+        533
+      ],
+      "document_refs": [
+        "PO-2025-00057",
+        "INV-2025-00220",
+        "INV-2025-00221",
+        "INV-2025-00222",
+        "INV-2025-00223"
+      ],
+      "description": "All 4 invoices for 'Software License - Enterprise Edition' charge rates exceeding PO rate 6000.00 (max: 9000.00)",
+      "reported_value": "9000.00",
+      "correct_value": "6000.00"
+    },
+    {
+      "finding_id": "F-138",
+      "category": "price_escalation",
+      "pages": [
+        35,
+        46,
+        47,
+        179,
+        180,
+        259,
+        260,
+        276,
+        277
+      ],
+      "document_refs": [
+        "PO-2025-00056",
+        "INV-2025-00217",
+        "INV-2025-00219",
+        "INV-2025-00216",
+        "INV-2025-00218"
+      ],
+      "description": "All 4 invoices for 'Printing & Stationery Supply' charge rates exceeding PO rate 5000.00 (max: 7500.00)",
+      "reported_value": "7500.00",
+      "correct_value": "5000.00"
+    },
+    {
+      "finding_id": "F-139",
+      "category": "price_escalation",
+      "pages": [
+        652,
+        653,
+        72,
+        73,
+        311,
+        312,
+        385,
+        386,
+        402,
+        403
+      ],
+      "document_refs": [
+        "PO-2025-00062",
+        "INV-2025-00243",
+        "INV-2025-00242",
+        "INV-2025-00241",
+        "INV-2025-00240"
+      ],
+      "description": "All 4 invoices for 'Payroll Processing Services' charge rates exceeding PO rate 11000.00 (max: 16500.00)",
+      "reported_value": "16500.00",
+      "correct_value": "11000.00"
+    },
+    {
+      "finding_id": "F-140",
+      "category": "price_escalation",
+      "pages": [
+        596,
+        88,
+        185,
+        216,
+        581
+      ],
+      "document_refs": [
+        "PO-2025-00061",
+        "INV-2025-00236",
+        "INV-2025-00238",
+        "INV-2025-00237",
+        "INV-2025-00239"
+      ],
+      "description": "All 4 invoices for 'Compliance Advisory Services' charge rates exceeding PO rate 10000.00 (max: 15000.00)",
+      "reported_value": "15000.00",
+      "correct_value": "10000.00"
+    },
+    {
+      "finding_id": "F-141",
+      "category": "price_escalation",
+      "pages": [
+        609,
+        92,
+        445,
+        529,
+        564
+      ],
+      "document_refs": [
+        "PO-2025-00059",
+        "INV-2025-00231",
+        "INV-2025-00229",
+        "INV-2025-00228",
+        "INV-2025-00230"
+      ],
+      "description": "All 4 invoices for 'Data Analytics Platform Development' charge rates exceeding PO rate 8000.00 (max: 12000.00)",
+      "reported_value": "12000.00",
+      "correct_value": "8000.00"
+    },
+    {
+      "finding_id": "F-142",
+      "category": "price_escalation",
+      "pages": [
+        193,
+        194,
+        119,
+        120,
+        399,
+        400,
+        434,
+        435,
+        645,
+        646
+      ],
+      "document_refs": [
+        "PO-2025-00064",
+        "INV-2025-00248",
+        "INV-2025-00250",
+        "INV-2025-00249",
+        "INV-2025-00251"
+      ],
+      "description": "All 4 invoices for 'Office Furniture Supply' charge rates exceeding PO rate 13000.00 (max: 19500.00)",
+      "reported_value": "19500.00",
+      "correct_value": "13000.00"
+    },
+    {
+      "finding_id": "F-143",
+      "category": "price_escalation",
+      "pages": [
+        662,
+        164,
+        270,
+        579,
+        668
+      ],
+      "document_refs": [
+        "PO-2025-00058",
+        "INV-2025-00224",
+        "INV-2025-00225",
+        "INV-2025-00226",
+        "INV-2025-00227"
+      ],
+      "description": "All 4 invoices for 'Software License - Enterprise Edition' charge rates exceeding PO rate 7000.00 (max: 10500.00)",
+      "reported_value": "10500.00",
+      "correct_value": "7000.00"
+    },
+    {
+      "finding_id": "F-144",
+      "category": "price_escalation",
+      "pages": [
+        186,
+        212,
+        258,
+        463,
+        669
+      ],
+      "document_refs": [
+        "PO-2025-00065",
+        "INV-2025-00252",
+        "INV-2025-00255",
+        "INV-2025-00253",
+        "INV-2025-00254"
+      ],
+      "description": "All 4 invoices for 'Compliance Advisory Services' charge rates exceeding PO rate 14000.00 (max: 21000.00)",
+      "reported_value": "21000.00",
+      "correct_value": "14000.00"
+    },
+    {
+      "finding_id": "F-145",
+      "category": "price_escalation",
+      "pages": [
+        291,
+        382,
+        401,
+        556,
+        663
+      ],
+      "document_refs": [
+        "PO-2025-00060",
+        "INV-2025-00232",
+        "INV-2025-00233",
+        "INV-2025-00235",
+        "INV-2025-00234"
+      ],
+      "description": "All 4 invoices for 'Printing & Stationery Supply' charge rates exceeding PO rate 9000.00 (max: 13500.00)",
+      "reported_value": "13500.00",
+      "correct_value": "9000.00"
+    },
+    {
+      "finding_id": "F-146",
+      "category": "balance_drift",
+      "pages": [
+        834,
+        835,
+        836,
+        837
+      ],
+      "document_refs": [
+        "BS-2025-00001",
+        "BS-2025-00002"
+      ],
+      "description": "Closing balance of BS-2025-00001 (211156.14) != opening balance of BS-2025-00002 (211231.14)",
+      "reported_value": "211231.14",
+      "correct_value": "211156.14"
+    },
+    {
+      "finding_id": "F-147",
+      "category": "balance_drift",
+      "pages": [
+        836,
+        837,
+        838,
+        839
+      ],
+      "document_refs": [
+        "BS-2025-00002",
+        "BS-2025-00003"
+      ],
+      "description": "Closing balance of BS-2025-00002 (-660898.67) != opening balance of BS-2025-00003 (-661018.67)",
+      "reported_value": "-661018.67",
+      "correct_value": "-660898.67"
+    },
+    {
+      "finding_id": "F-148",
+      "category": "balance_drift",
+      "pages": [
+        838,
+        839,
+        840,
+        841
+      ],
+      "document_refs": [
+        "BS-2025-00003",
+        "BS-2025-00004"
+      ],
+      "description": "Closing balance of BS-2025-00003 (-508180.69) != opening balance of BS-2025-00004 (-508030.69)",
+      "reported_value": "-508030.69",
+      "correct_value": "-508180.69"
+    },
+    {
+      "finding_id": "F-149",
+      "category": "balance_drift",
+      "pages": [
+        840,
+        841,
+        842,
+        843
+      ],
+      "document_refs": [
+        "BS-2025-00004",
+        "BS-2025-00005"
+      ],
+      "description": "Closing balance of BS-2025-00004 (-1760273.17) != opening balance of BS-2025-00005 (-1760318.17)",
+      "reported_value": "-1760318.17",
+      "correct_value": "-1760273.17"
+    },
+    {
+      "finding_id": "F-150",
+      "category": "balance_drift",
+      "pages": [
+        842,
+        843,
+        844
+      ],
+      "document_refs": [
+        "BS-2025-00005",
+        "BS-2025-00006"
+      ],
+      "description": "Closing balance of BS-2025-00005 (-2433525.51) != opening balance of BS-2025-00006 (-2433275.51)",
+      "reported_value": "-2433275.51",
+      "correct_value": "-2433525.51"
+    },
+    {
+      "finding_id": "F-151",
+      "category": "balance_drift",
+      "pages": [
+        844,
+        845,
+        846
+      ],
+      "document_refs": [
+        "BS-2025-00006",
+        "BS-2025-00007"
+      ],
+      "description": "Closing balance of BS-2025-00006 (-3726220.18) != opening balance of BS-2025-00007 (-3726040.18)",
+      "reported_value": "-3726040.18",
+      "correct_value": "-3726220.18"
+    },
+    {
+      "finding_id": "F-152",
+      "category": "balance_drift",
+      "pages": [
+        845,
+        846,
+        847
+      ],
+      "document_refs": [
+        "BS-2025-00007",
+        "BS-2025-00008"
+      ],
+      "description": "Closing balance of BS-2025-00007 (-3503128.66) != opening balance of BS-2025-00008 (-3503258.66)",
+      "reported_value": "-3503258.66",
+      "correct_value": "-3503128.66"
+    },
+    {
+      "finding_id": "F-153",
+      "category": "balance_drift",
+      "pages": [
+        847,
+        848,
+        849
+      ],
+      "document_refs": [
+        "BS-2025-00008",
+        "BS-2025-00009"
+      ],
+      "description": "Closing balance of BS-2025-00008 (-4662128.52) != opening balance of BS-2025-00009 (-4662033.52)",
+      "reported_value": "-4662033.52",
+      "correct_value": "-4662128.52"
+    },
+    {
+      "finding_id": "F-154",
+      "category": "balance_drift",
+      "pages": [
+        848,
+        849,
+        850,
+        851
+      ],
+      "document_refs": [
+        "BS-2025-00009",
+        "BS-2025-00010"
+      ],
+      "description": "Closing balance of BS-2025-00009 (-5291198.69) != opening balance of BS-2025-00010 (-5291278.69)",
+      "reported_value": "-5291278.69",
+      "correct_value": "-5291198.69"
+    },
+    {
+      "finding_id": "F-155",
+      "category": "balance_drift",
+      "pages": [
+        850,
+        851,
+        852,
+        853
+      ],
+      "document_refs": [
+        "BS-2025-00010",
+        "BS-2025-00011"
+      ],
+      "description": "Closing balance of BS-2025-00010 (-5909490.77) != opening balance of BS-2025-00011 (-5909330.77)",
+      "reported_value": "-5909330.77",
+      "correct_value": "-5909490.77"
+    },
+    {
+      "finding_id": "F-156",
+      "category": "balance_drift",
+      "pages": [
+        852,
+        853,
+        854,
+        855
+      ],
+      "document_refs": [
+        "BS-2025-00011",
+        "BS-2025-00012"
+      ],
+      "description": "Closing balance of BS-2025-00011 (-6655340.20) != opening balance of BS-2025-00012 (-6655285.20)",
+      "reported_value": "-6655285.20",
+      "correct_value": "-6655340.20"
+    },
+    {
+      "finding_id": "F-157",
+      "category": "balance_drift",
+      "pages": [
+        856,
+        857,
+        858,
+        859
+      ],
+      "document_refs": [
+        "BS-2025-00013",
+        "BS-2025-00014"
+      ],
+      "description": "Closing balance of BS-2025-00013 (781770.59) != opening balance of BS-2025-00014 (781660.59)",
+      "reported_value": "781660.59",
+      "correct_value": "781770.59"
+    },
+    {
+      "finding_id": "F-158",
+      "category": "balance_drift",
+      "pages": [
+        858,
+        859,
+        860
+      ],
+      "document_refs": [
+        "BS-2025-00014",
+        "BS-2025-00015"
+      ],
+      "description": "Closing balance of BS-2025-00014 (-226138.51) != opening balance of BS-2025-00015 (-225938.51)",
+      "reported_value": "-225938.51",
+      "correct_value": "-226138.51"
+    },
+    {
+      "finding_id": "F-159",
+      "category": "balance_drift",
+      "pages": [
+        860,
+        861,
+        862
+      ],
+      "document_refs": [
+        "BS-2025-00015",
+        "BS-2025-00016"
+      ],
+      "description": "Closing balance of BS-2025-00015 (-754031.30) != opening balance of BS-2025-00016 (-754091.30)",
+      "reported_value": "-754091.30",
+      "correct_value": "-754031.30"
+    },
+    {
+      "finding_id": "F-160",
+      "category": "balance_drift",
+      "pages": [
+        861,
+        862,
+        863,
+        864
+      ],
+      "document_refs": [
+        "BS-2025-00016",
+        "BS-2025-00017"
+      ],
+      "description": "Closing balance of BS-2025-00016 (-1498523.97) != opening balance of BS-2025-00017 (-1498438.97)",
+      "reported_value": "-1498438.97",
+      "correct_value": "-1498523.97"
+    },
+    {
+      "finding_id": "F-161",
+      "category": "circular_reference",
+      "pages": [
+        329,
+        39,
+        503
+      ],
+      "document_refs": [
+        "CN-2025-00011",
+        "CN-2025-00012",
+        "DN-2025-00006"
+      ],
+      "description": "Circular reference chain: CN-2025-00012 -> DN-2025-00006 -> CN-2025-00011 -> CN-2025-00012",
+      "reported_value": "CN-2025-00012 -> DN-2025-00006 -> CN-2025-00011 -> CN-2025-00012",
+      "correct_value": "Should trace back to a real invoice (INV-)"
+    },
+    {
+      "finding_id": "F-162",
+      "category": "circular_reference",
+      "pages": [
+        616,
+        55,
+        67
+      ],
+      "document_refs": [
+        "CN-2025-00005",
+        "CN-2025-00006",
+        "DN-2025-00003"
+      ],
+      "description": "Circular reference chain: CN-2025-00006 -> DN-2025-00003 -> CN-2025-00005 -> CN-2025-00006",
+      "reported_value": "CN-2025-00006 -> DN-2025-00003 -> CN-2025-00005 -> CN-2025-00006",
+      "correct_value": "Should trace back to a real invoice (INV-)"
+    },
+    {
+      "finding_id": "F-163",
+      "category": "circular_reference",
+      "pages": [
+        83,
+        416,
+        422
+      ],
+      "document_refs": [
+        "CN-2025-00013",
+        "CN-2025-00014",
+        "DN-2025-00007"
+      ],
+      "description": "Circular reference chain: CN-2025-00013 -> CN-2025-00014 -> DN-2025-00007 -> CN-2025-00013",
+      "reported_value": "CN-2025-00013 -> CN-2025-00014 -> DN-2025-00007 -> CN-2025-00013",
+      "correct_value": "Should trace back to a real invoice (INV-)"
+    },
+    {
+      "finding_id": "F-164",
+      "category": "circular_reference",
+      "pages": [
+        133,
+        299,
+        10
+      ],
+      "document_refs": [
+        "CN-2025-00016",
+        "CN-2025-00015",
+        "DN-2025-00008"
+      ],
+      "description": "Circular reference chain: CN-2025-00016 -> DN-2025-00008 -> CN-2025-00015 -> CN-2025-00016",
+      "reported_value": "CN-2025-00016 -> DN-2025-00008 -> CN-2025-00015 -> CN-2025-00016",
+      "correct_value": "Should trace back to a real invoice (INV-)"
+    },
+    {
+      "finding_id": "F-165",
+      "category": "circular_reference",
+      "pages": [
+        141,
+        519,
+        536
+      ],
+      "document_refs": [
+        "CN-2025-00002",
+        "DN-2025-00001",
+        "CN-2025-00001"
+      ],
+      "description": "Circular reference chain: CN-2025-00002 -> DN-2025-00001 -> CN-2025-00001 -> CN-2025-00002",
+      "reported_value": "CN-2025-00002 -> DN-2025-00001 -> CN-2025-00001 -> CN-2025-00002",
+      "correct_value": "Should trace back to a real invoice (INV-)"
+    },
+    {
+      "finding_id": "F-166",
+      "category": "circular_reference",
+      "pages": [
+        102,
+        384,
+        195
+      ],
+      "document_refs": [
+        "DN-2025-00002",
+        "CN-2025-00004",
+        "CN-2025-00003"
+      ],
+      "description": "Circular reference chain: CN-2025-00003 -> CN-2025-00004 -> DN-2025-00002 -> CN-2025-00003",
+      "reported_value": "CN-2025-00003 -> CN-2025-00004 -> DN-2025-00002 -> CN-2025-00003",
+      "correct_value": "Should trace back to a real invoice (INV-)"
+    },
+    {
+      "finding_id": "F-167",
+      "category": "circular_reference",
+      "pages": [
+        256,
+        534,
+        346
+      ],
+      "document_refs": [
+        "CN-2025-00010",
+        "CN-2025-00009",
+        "DN-2025-00005"
+      ],
+      "description": "Circular reference chain: CN-2025-00010 -> DN-2025-00005 -> CN-2025-00009 -> CN-2025-00010",
+      "reported_value": "CN-2025-00010 -> DN-2025-00005 -> CN-2025-00009 -> CN-2025-00010",
+      "correct_value": "Should trace back to a real invoice (INV-)"
+    },
+    {
+      "finding_id": "F-168",
+      "category": "circular_reference",
+      "pages": [
+        321,
+        675,
+        600
+      ],
+      "document_refs": [
+        "CN-2025-00007",
+        "CN-2025-00008",
+        "DN-2025-00004"
+      ],
+      "description": "Circular reference chain: CN-2025-00007 -> CN-2025-00008 -> DN-2025-00004 -> CN-2025-00007",
+      "reported_value": "CN-2025-00007 -> CN-2025-00008 -> DN-2025-00004 -> CN-2025-00007",
+      "correct_value": "Should trace back to a real invoice (INV-)"
+    },
+    {
+      "finding_id": "F-169",
+      "category": "triple_expense_claim",
+      "pages": [
+        897,
+        936,
+        937,
+        960
+      ],
+      "document_refs": [
+        "EXP-2025-00047",
+        "EXP-2025-00046",
+        "EXP-2025-00045"
+      ],
+      "description": "Expense 'Sheraton Ahmedabad - 2 night' for 9433.34 claimed in 3 reports: EXP-2025-00047, EXP-2025-00046, EXP-2025-00045",
+      "reported_value": "9433.34 x 3",
+      "correct_value": "9433.34"
+    },
+    {
+      "finding_id": "F-170",
+      "category": "triple_expense_claim",
+      "pages": [
+        898,
+        899,
+        906,
+        907,
+        992,
+        993
+      ],
+      "document_refs": [
+        "EXP-2025-00039",
+        "EXP-2025-00040",
+        "EXP-2025-00041"
+      ],
+      "description": "Expense 'Radisson Kolkata - 2 nights' for 24684.11 claimed in 3 reports: EXP-2025-00039, EXP-2025-00040, EXP-2025-00041",
+      "reported_value": "24684.11 x 3",
+      "correct_value": "24684.11"
+    },
+    {
+      "finding_id": "F-171",
+      "category": "triple_expense_claim",
+      "pages": [
+        904,
+        905,
+        913,
+        914,
+        964,
+        965
+      ],
+      "document_refs": [
+        "EXP-2025-00049",
+        "EXP-2025-00050",
+        "EXP-2025-00048"
+      ],
+      "description": "Expense 'Westin Jaipur - 2 nights' for 21200.90 claimed in 3 reports: EXP-2025-00049, EXP-2025-00050, EXP-2025-00048",
+      "reported_value": "21200.90 x 3",
+      "correct_value": "21200.90"
+    },
+    {
+      "finding_id": "F-172",
+      "category": "triple_expense_claim",
+      "pages": [
+        915,
+        916,
+        951,
+        952,
+        953
+      ],
+      "document_refs": [
+        "EXP-2025-00025",
+        "EXP-2025-00024",
+        "EXP-2025-00026"
+      ],
+      "description": "Expense 'Oberoi Delhi - 2 nights' for 10864.19 claimed in 3 reports: EXP-2025-00025, EXP-2025-00024, EXP-2025-00026",
+      "reported_value": "10864.19 x 3",
+      "correct_value": "10864.19"
+    },
+    {
+      "finding_id": "F-173",
+      "category": "triple_expense_claim",
+      "pages": [
+        919,
+        920,
+        976,
+        977,
+        995
+      ],
+      "document_refs": [
+        "EXP-2025-00023",
+        "EXP-2025-00022",
+        "EXP-2025-00021"
+      ],
+      "description": "Expense 'Taj Mumbai - 2 nights' for 10628.98 claimed in 3 reports: EXP-2025-00023, EXP-2025-00022, EXP-2025-00021",
+      "reported_value": "10628.98 x 3",
+      "correct_value": "10628.98"
+    },
+    {
+      "finding_id": "F-174",
+      "category": "triple_expense_claim",
+      "pages": [
+        921,
+        922,
+        968,
+        981
+      ],
+      "document_refs": [
+        "EXP-2025-00044",
+        "EXP-2025-00043",
+        "EXP-2025-00042"
+      ],
+      "description": "Expense 'Hilton Gurgaon - 2 nights' for 12178.53 claimed in 3 reports: EXP-2025-00044, EXP-2025-00043, EXP-2025-00042",
+      "reported_value": "12178.53 x 3",
+      "correct_value": "12178.53"
+    },
+    {
+      "finding_id": "F-175",
+      "category": "triple_expense_claim",
+      "pages": [
+        929,
+        945,
+        946,
+        998,
+        999
+      ],
+      "document_refs": [
+        "EXP-2025-00029",
+        "EXP-2025-00028",
+        "EXP-2025-00027"
+      ],
+      "description": "Expense 'ITC Bangalore - 2 nights' for 24020.00 claimed in 3 reports: EXP-2025-00029, EXP-2025-00028, EXP-2025-00027",
+      "reported_value": "24020.00 x 3",
+      "correct_value": "24020.00"
+    },
+    {
+      "finding_id": "F-176",
+      "category": "triple_expense_claim",
+      "pages": [
+        933,
+        940,
+        941,
+        961
+      ],
+      "document_refs": [
+        "EXP-2025-00032",
+        "EXP-2025-00030",
+        "EXP-2025-00031"
+      ],
+      "description": "Expense 'Leela Chennai - 2 nights' for 18071.84 claimed in 3 reports: EXP-2025-00032, EXP-2025-00030, EXP-2025-00031",
+      "reported_value": "18071.84 x 3",
+      "correct_value": "18071.84"
+    },
+    {
+      "finding_id": "F-177",
+      "category": "triple_expense_claim",
+      "pages": [
+        934,
+        935,
+        972,
+        973,
+        979,
+        980
+      ],
+      "document_refs": [
+        "EXP-2025-00035",
+        "EXP-2025-00034",
+        "EXP-2025-00033"
+      ],
+      "description": "Expense 'Marriott Hyderabad - 2 night' for 11869.37 claimed in 3 reports: EXP-2025-00035, EXP-2025-00034, EXP-2025-00033",
+      "reported_value": "11869.37 x 3",
+      "correct_value": "11869.37"
+    },
+    {
+      "finding_id": "F-178",
+      "category": "triple_expense_claim",
+      "pages": [
+        938,
+        939,
+        984,
+        985,
+        991
+      ],
+      "document_refs": [
+        "EXP-2025-00037",
+        "EXP-2025-00036",
+        "EXP-2025-00038"
+      ],
+      "description": "Expense 'Hyatt Pune - 2 nights' for 6428.53 claimed in 3 reports: EXP-2025-00037, EXP-2025-00036, EXP-2025-00038",
+      "reported_value": "6428.53 x 3",
+      "correct_value": "6428.53"
+    },
+    {
+      "finding_id": "F-179",
+      "category": "employee_id_collision",
+      "pages": [
+        908,
+        978,
+        989,
+        990
+      ],
+      "document_refs": [
+        "EXP-2025-00064",
+        "EXP-2025-00063",
+        "EXP-2025-00006"
+      ],
+      "description": "Employee ID EMP-1006 used by multiple people: Ritu Agarwal, Suresh Iyer",
+      "reported_value": "EMP-1006: Ritu Agarwal, Suresh Iyer",
+      "correct_value": "EMP-1006 should map to a single employee"
+    },
+    {
+      "finding_id": "F-180",
+      "category": "employee_id_collision",
+      "pages": [
+        909,
+        910,
+        930,
+        942
+      ],
+      "document_refs": [
+        "EXP-2025-00002",
+        "EXP-2025-00055",
+        "EXP-2025-00056"
+      ],
+      "description": "Employee ID EMP-1002 used by multiple people: Amit Patel, Deepak Rao",
+      "reported_value": "EMP-1002: Amit Patel, Deepak Rao",
+      "correct_value": "EMP-1002 should map to a single employee"
+    },
+    {
+      "finding_id": "F-181",
+      "category": "employee_id_collision",
+      "pages": [
+        911,
+        912,
+        966,
+        967,
+        988
+      ],
+      "document_refs": [
+        "EXP-2025-00001",
+        "EXP-2025-00053",
+        "EXP-2025-00054"
+      ],
+      "description": "Employee ID EMP-1001 used by multiple people: Kavita Desai, Priya Sharma",
+      "reported_value": "EMP-1001: Kavita Desai, Priya Sharma",
+      "correct_value": "EMP-1001 should map to a single employee"
+    },
+    {
+      "finding_id": "F-182",
+      "category": "employee_id_collision",
+      "pages": [
+        917,
+        918,
+        969,
+        970,
+        974,
+        975
+      ],
+      "document_refs": [
+        "EXP-2025-00060",
+        "EXP-2025-00059",
+        "EXP-2025-00004"
+      ],
+      "description": "Employee ID EMP-1004 used by multiple people: Naveen Hegde, Vikram Singh",
+      "reported_value": "EMP-1004: Naveen Hegde, Vikram Singh",
+      "correct_value": "EMP-1004 should map to a single employee"
+    },
+    {
+      "finding_id": "F-183",
+      "category": "employee_id_collision",
+      "pages": [
+        925,
+        926,
+        971,
+        1000
+      ],
+      "document_refs": [
+        "EXP-2025-00005",
+        "EXP-2025-00061",
+        "EXP-2025-00062"
+      ],
+      "description": "Employee ID EMP-1005 used by multiple people: Ananya Reddy, Swati Kulkarni",
+      "reported_value": "EMP-1005: Ananya Reddy, Swati Kulkarni",
+      "correct_value": "EMP-1005 should map to a single employee"
+    },
+    {
+      "finding_id": "F-184",
+      "category": "employee_id_collision",
+      "pages": [
+        928,
+        950,
+        982,
+        983
+      ],
+      "document_refs": [
+        "EXP-2025-00058",
+        "EXP-2025-00057",
+        "EXP-2025-00003"
+      ],
+      "description": "Employee ID EMP-1003 used by multiple people: Pooja Mishra, Sneha Gupta",
+      "reported_value": "EMP-1003: Pooja Mishra, Sneha Gupta",
+      "correct_value": "EMP-1003 should map to a single employee"
+    },
+    {
+      "finding_id": "F-185",
+      "category": "employee_id_collision",
+      "pages": [
+        932,
+        956,
+        957
+      ],
+      "document_refs": [
+        "EXP-2025-00051",
+        "EXP-2025-00052"
+      ],
+      "description": "Employee ID EMP-1000 used by multiple people: Rahul Verma, Rajesh Kumar",
+      "reported_value": "EMP-1000: Rahul Verma, Rajesh Kumar",
+      "correct_value": "EMP-1000 should map to a single employee"
+    },
+    {
+      "finding_id": "F-186",
+      "category": "fake_vendor",
+      "pages": [
+        137
+      ],
+      "document_refs": [
+        "INV-2025-00261"
+      ],
+      "description": "Vendor 'Skyline Digital Ventures Pvt Ltd' does not exist in Vendor Master (best match score: 50.90909090909091%)",
+      "reported_value": "Skyline Digital Ventures Pvt Ltd",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-187",
+      "category": "fake_vendor",
+      "pages": [
+        200,
+        201
+      ],
+      "document_refs": [
+        "INV-2025-00260"
+      ],
+      "description": "Vendor 'Summit Global Holdings Ltd' does not exist in Vendor Master (best match score: 51.162790697674424%)",
+      "reported_value": "Summit Global Holdings Ltd",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-188",
+      "category": "fake_vendor",
+      "pages": [
+        246
+      ],
+      "document_refs": [
+        "INV-2025-00258"
+      ],
+      "description": "Vendor 'Apex Strategy Consulting LLP' does not exist in Vendor Master (best match score: 45.614035087719294%)",
+      "reported_value": "Apex Strategy Consulting LLP",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-189",
+      "category": "fake_vendor",
+      "pages": [
+        272,
+        273
+      ],
+      "document_refs": [
+        "INV-2025-00264"
+      ],
+      "description": "Vendor 'Nova Integrated Systems Pvt Ltd' does not exist in Vendor Master (best match score: 60.37735849056604%)",
+      "reported_value": "Nova Integrated Systems Pvt Ltd",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-190",
+      "category": "fake_vendor",
+      "pages": [
+        284
+      ],
+      "document_refs": [
+        "INV-2025-00257"
+      ],
+      "description": "Vendor 'Bharat Core Infra Services Ltd' does not exist in Vendor Master (best match score: 67.79661016949152%)",
+      "reported_value": "Bharat Core Infra Services Ltd",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-191",
+      "category": "fake_vendor",
+      "pages": [
+        465
+      ],
+      "document_refs": [
+        "INV-2025-00265"
+      ],
+      "description": "Vendor 'Summit Global Holdings Ltd' does not exist in Vendor Master (best match score: 51.162790697674424%)",
+      "reported_value": "Summit Global Holdings Ltd",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-192",
+      "category": "fake_vendor",
+      "pages": [
+        477
+      ],
+      "document_refs": [
+        "INV-2025-00263"
+      ],
+      "description": "Vendor 'Apex Strategy Consulting LLP' does not exist in Vendor Master (best match score: 45.614035087719294%)",
+      "reported_value": "Apex Strategy Consulting LLP",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-193",
+      "category": "fake_vendor",
+      "pages": [
+        520,
+        521
+      ],
+      "document_refs": [
+        "INV-2025-00256"
+      ],
+      "description": "Vendor 'Skyline Digital Ventures Pvt Ltd' does not exist in Vendor Master (best match score: 50.90909090909091%)",
+      "reported_value": "Skyline Digital Ventures Pvt Ltd",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-194",
+      "category": "fake_vendor",
+      "pages": [
+        629
+      ],
+      "document_refs": [
+        "INV-2025-00259"
+      ],
+      "description": "Vendor 'Nova Integrated Systems Pvt Ltd' does not exist in Vendor Master (best match score: 60.37735849056604%)",
+      "reported_value": "Nova Integrated Systems Pvt Ltd",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-195",
+      "category": "fake_vendor",
+      "pages": [
+        631,
+        632
+      ],
+      "document_refs": [
+        "INV-2025-00262"
+      ],
+      "description": "Vendor 'Bharat Core Infra Services Ltd' does not exist in Vendor Master (best match score: 67.79661016949152%)",
+      "reported_value": "Bharat Core Infra Services Ltd",
+      "correct_value": "Not in Vendor Master"
+    },
+    {
+      "finding_id": "F-196",
+      "category": "phantom_po_reference",
+      "pages": [
+        60
+      ],
+      "document_refs": [
+        "INV-2025-00269"
+      ],
+      "description": "Invoice references PO 'PO-2025-99004' which does not exist in the dataset",
+      "reported_value": "PO-2025-99004",
+      "correct_value": "PO does not exist"
+    },
+    {
+      "finding_id": "F-197",
+      "category": "phantom_po_reference",
+      "pages": [
+        142,
+        143
+      ],
+      "document_refs": [
+        "INV-2025-00270"
+      ],
+      "description": "Invoice references PO 'PO-2025-99005' which does not exist in the dataset",
+      "reported_value": "PO-2025-99005",
+      "correct_value": "PO does not exist"
+    },
+    {
+      "finding_id": "F-198",
+      "category": "phantom_po_reference",
+      "pages": [
+        147,
+        148
+      ],
+      "document_refs": [
+        "INV-2025-00268"
+      ],
+      "description": "Invoice references PO 'PO-2025-99003' which does not exist in the dataset",
+      "reported_value": "PO-2025-99003",
+      "correct_value": "PO does not exist"
+    },
+    {
+      "finding_id": "F-199",
+      "category": "phantom_po_reference",
+      "pages": [
+        319
+      ],
+      "document_refs": [
+        "INV-2025-00266"
+      ],
+      "description": "Invoice references PO 'PO-2025-99001' which does not exist in the dataset",
+      "reported_value": "PO-2025-99001",
+      "correct_value": "PO does not exist"
+    },
+    {
+      "finding_id": "F-200",
+      "category": "phantom_po_reference",
+      "pages": [
+        459
+      ],
+      "document_refs": [
+        "INV-2025-00267"
+      ],
+      "description": "Invoice references PO 'PO-2025-99002' which does not exist in the dataset",
+      "reported_value": "PO-2025-99002",
+      "correct_value": "PO does not exist"
+    }
+  ]
+}
